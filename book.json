@@ -211,5 +211,10 @@
    "ending": "neutral",
    "title": "Обратный путь"
   }
- ]
+ ],
+ "lock": {
+  "salt": "YWlSaet+r9Ce+T2378C8hg==",
+  "iter": 250000,
+  "check": "Hji53Ib2hRjbytTUW7CW5cDYuyfMkzBjTOHeyrG2QfTzn5o="
+ }
 }
