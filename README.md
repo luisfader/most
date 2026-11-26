@@ -7,6 +7,7 @@
 - `index.html`: el sitio completo (no necesita compilación). Aviso 18+, portada con el panel de finales, lector con temas y tamaño de letra.
 - `cover.enc`: la portada, cifrada igual que los episodios. Se ve en la página de inicio solo después de entrar con la contraseña.
 - `game.js`: minijuego «Мост» (estilo dinosaurio de Chrome) al final del episodio 1. Natalia cruza el puente y se encuentra con Robert; las opciones del episodio aparecen al ganar (o al pulsar «Пропустить» tras dos intentos). Se recuerda en `localStorage` (`most:game1`).
+- `places.js`: sección «Разделы романа» de la portada → juego «Угадай место»: 12 cartas con lugares de Moscú dibujados en vector (SVG). Empiezan en primer plano; cada error aleja la imagen y al acertar se ve el lugar entero con un dato. Se pasan deslizando en ambas direcciones. Progreso en `localStorage` (`most:places`). Para sumar secciones, agregar entradas a `SECTIONS` en `index.html`.
 - `img/`: ilustraciones de los episodios, cifradas (`01.enc`, `03.enc`, `04a.enc`…). En el `.md` del episodio se ponen en un párrafo propio con el nombre del JPG: `![texto alternativo](img/01.jpg)`; el sitio carga el `.enc` correspondiente.
 - `book.json`: título, descripción y lista de episodios. Los finales llevan `"ending": "tragic" | "neutral" | "happy" | "wedding"`.
 - `episodes/NN.enc`: un archivo por episodio, **cifrado** (ver «Contraseña»). Una vez descifrado es Markdown: Párrafos separados por una línea en blanco, `*cursiva*`, `**negrita**`, `***` para un cambio de escena. Las decisiones van al final en un bloque:
